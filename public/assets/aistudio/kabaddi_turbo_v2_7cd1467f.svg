@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="320" viewBox="0 0 1920 320" role="img" aria-labelledby="title desc">
+<title id="title">Kabaddi TURBO V2 scoreboard</title><desc id="desc">Wide editable team names, isolated scores, central raid countdown and half, and player counts. Transparent vector artwork.</desc>
+<defs>
+<linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#778395"/><stop offset=".28" stop-color="#333e50"/><stop offset="1" stop-color="#101722"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#303a49"/><stop offset="1" stop-color="#111721"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#790e23"/><stop offset=".58" stop-color="#bd1534"/><stop offset="1" stop-color="#ed324b"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#122d70"/><stop offset=".58" stop-color="#1d50b0"/><stop offset="1" stop-color="#287de7"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#e9eff7"/><stop offset="1" stop-color="#b6c2d1"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0ab"/><stop offset=".5" stop-color="#ffdd60"/><stop offset="1" stop-color="#ffb728"/></linearGradient>
+<pattern id="speed" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M-4 4L4 -4M0 16L16 0M12 20L20 12" stroke="#fff" stroke-opacity=".12" stroke-width="2"/></pattern>
+<clipPath id="name-clip"><path d="M40 76H670L646 226H103L69 193Z"/></clipPath>
+<g id="wing-frame">
+<path d="M8 59H852L882 88L850 247H687L641 288H178L130 251H96L51 210Z" fill="#080c13"/>
+<path d="M14 53H852L880 85L844 239H684L638 280H180L132 243H100L57 203Z" fill="url(#frame)" stroke="#657185" stroke-width="2"/>
+<path d="M29 66H854L865 83H36Z" fill="#a4b1c2" opacity=".72"/>
+<path d="M40 76H852L827 230H103L69 193Z" fill="#101620"/>
+<path d="M145 239H665L631 269H184Z" fill="#141d2a"/>
+</g>
+<g id="wing-detail" clip-path="url(#name-clip)">
+<path d="M40 76H670L642 93H45Z" fill="#fff" opacity=".14"/>
+<path d="M39 76H210L83 210H30Z" fill="url(#speed)"/>
+<path d="M51 177L145 76H173L69 190Z" fill="#050b15" opacity=".21"/>
+<path d="M78 201L196 76H207L89 211Z" fill="#050b15" opacity=".16"/>
+<path d="M78 93H122L105 110H61Z" fill="#fff" opacity=".70"/>
+<path d="M129 93H143L126 110H112Z" fill="#fff" opacity=".70"/>
+<path d="M100 216H648L646 226H106Z" fill="#080c13" opacity=".29"/>
+</g>
+<g id="score-plate">
+<path d="M671 76H843L822 231H645Z" fill="#0a1019"/>
+<path d="M678 79H833L817 226H654Z" fill="url(#silver)"/>
+<path d="M678 79H833L832 86H677Z" fill="#fff"/>
+<path d="M655 218H818L817 226H654Z" fill="#8a9aaf"/>
+<path d="M667 212H820" stroke="#fff" opacity=".35" stroke-width="2"/>
+</g>
+<g id="player-marks"><path d="M5 0H23L18 17H0Z"/><path d="M31 0H49L44 17H26Z"/><path d="M57 0H75L70 17H52Z"/><path d="M83 0H101L96 17H78Z"/><path d="M109 0H127L122 17H104Z"/><path d="M135 0H153L148 17H130Z"/><path d="M161 0H179L174 17H156Z"/></g>
+<style>
+.team{font-family:Arial,'Liberation Sans',sans-serif;font-size:55px;font-weight:900;font-style:italic;fill:white;text-anchor:middle}
+.num{font-family:Arial,'Liberation Sans',sans-serif;font-weight:900;font-style:italic;text-anchor:middle;font-variant-numeric:tabular-nums}
+.label{font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;letter-spacing:2.5px;fill:#e8edf6}
+</style>
+</defs>
+<g id="left-wing">
+<use xlink:href="#wing-frame"/><path d="M40 76H670L646 226H103L69 193Z" fill="url(#red)"/><use xlink:href="#wing-detail"/><path d="M104 219H647L646 226H103Z" fill="#ff5d70"/><use xlink:href="#score-plate"/><path d="M184 270H631L638 262H175Z" fill="#f34861"/>
+</g>
+<g id="right-wing" transform="translate(1920 0) scale(-1 1)">
+<use xlink:href="#wing-frame"/><path d="M40 76H670L646 226H103L69 193Z" fill="url(#blue)"/><use xlink:href="#wing-detail"/><path d="M104 219H647L646 226H103Z" fill="#67abff"/><use xlink:href="#score-plate"/><path d="M184 270H631L638 262H175Z" fill="#5e9fff"/>
+</g>
+<!-- Shield: narrower shoulders, sculpted tapered base -->
+<g id="central-shield">
+<path d="M865 20H1055L1090 51L1122 72L1100 230L1059 278L960 308L861 278L820 230L798 72L830 51Z" fill="#070b11"/>
+<path d="M865 12H1055L1087 44L1116 65L1095 225L1053 272L960 299L867 272L825 225L804 65L833 44Z" fill="url(#frame)" stroke="#7b8798" stroke-width="2"/>
+<path d="M871 23H1049L1080 54L1104 72L1083 219L1047 260L960 286L873 260L837 219L816 72L840 54Z" fill="#101620"/>
+<path d="M873 33H1047L1072 57L1052 69H868L848 57Z" fill="#354152"/>
+<path d="M846 79H1074L1060 213L1036 246L960 271L884 246L860 213Z" fill="url(#dark)"/>
+<path d="M820 74L839 86L859 214L846 226Z" fill="#e93950"/>
+<path d="M1100 74L1081 86L1061 214L1074 226Z" fill="#498fee"/>
+<path d="M862 230L891 255L960 277L1029 255L1058 230L1039 257L960 282L881 257Z" fill="url(#gold)"/>
+<path d="M873 72H1047" stroke="#778394" stroke-width="1.5" opacity=".7"/>
+</g>
+<g id="team-names">
+<text id="team-a-name" class="team" x="362" y="170">TEAM A</text>
+<text id="team-b-name" class="team" x="1558" y="170">TEAM B</text>
+</g>
+<g id="scores" fill="#121c2c">
+<text id="team-a-score" class="num" x="744" y="183" font-size="91">00</text>
+<text id="team-b-score" class="num" x="1176" y="183" font-size="91">00</text>
+</g>
+<g id="player-counts">
+<text class="label" x="216" y="258" font-size="19">PLAYERS</text><text id="team-a-players" class="num" x="354" y="260" font-size="30" fill="#ff7b8a">7</text><use xlink:href="#player-marks" x="385" y="242" fill="#f45d72"/>
+<text class="label" x="1354" y="258" font-size="19">PLAYERS</text><text id="team-b-players" class="num" x="1492" y="260" font-size="30" fill="#85b8ff">7</text><use xlink:href="#player-marks" x="1523" y="242" fill="#71a8ff"/>
+</g>
+<g id="match-state">
+<text id="half-label" class="label" x="960" y="58" font-size="24" text-anchor="middle">1ST HALF</text>
+<text id="raid-timer" class="num" x="960" y="203" font-size="134" fill="url(#gold)">30</text>
+</g>
+</svg>

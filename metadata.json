@@ -1,0 +1,6 @@
+{
+  "name": "Matside Kabaddi",
+  "description": "Live broadcast-grade Kabaddi scoreboard and match console with 30-second raid clock, Do-or-Die tracking, Super Tackle detection, All-Out Lona mechanics, and play-by-play log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
